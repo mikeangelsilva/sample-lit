@@ -1,4 +1,6 @@
+@import '@hcl-software/enchanted-web-components/enchanted.css';
+
 :root {
-  color-scheme: light dark;
+  color-scheme: light;
   background-color: #ffffff;
 }
