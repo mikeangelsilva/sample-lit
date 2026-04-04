@@ -1,10 +1,8 @@
 import { LitElement, html } from "lit";
 import { customElement } from "lit/decorators.js";
+
 /**
  * The main app component.
- *
- * @slot - This element has a slot
- * @csspart button - The button
  */
 @customElement("app-root")
 export class AppRoot extends LitElement {
@@ -14,7 +12,7 @@ export class AppRoot extends LitElement {
 
   render() {
     return html`
-    <h1>Welcome to Lit!</h1>
+      <h1>Welcome to Lit!</h1>
     `;
   }
 }
