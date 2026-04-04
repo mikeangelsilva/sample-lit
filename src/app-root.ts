@@ -1,9 +1,5 @@
 import { LitElement, html } from "lit";
 import { customElement } from "lit/decorators.js";
-import "./user-table";
-import "@hcl-software/enchanted-web-components/components/atomic-component/enchanted-button";
-import "./user-table";
-
 /**
  * The main app component.
  *
@@ -18,14 +14,7 @@ export class AppRoot extends LitElement {
 
   render() {
     return html`
-      <enchanted-button
-        @click=${() => alert("Add User clicked!")}
-        style="margin-bottom: 16px;"
-        variant="contained"
-        buttontext="Primary Action"
-      >
-      </enchanted-button>
-      <user-table></user-table>
+    <h1>Welcome to Lit!</h1>
     `;
   }
 }
